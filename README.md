@@ -1,5 +1,7 @@
 # Simulasi Penyusutan Nilai Mobil Bekas (Metode Euler)
 Tugas Akhir 09 - Praktikum Pemodelan dan Simulasi
+
+
 Nama: Syifa Kanita Putri G | NIM: 301240016
 
 ## Deskripsi
